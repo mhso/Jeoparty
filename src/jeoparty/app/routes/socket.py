@@ -14,7 +14,7 @@ from mhooge_flask.logging import logger
 from jeoparty.api.database import Database
 from jeoparty.api.enums import PowerUpType
 from jeoparty.api.orm.models import Game, GameContestant
-from jeoparty.app.routes.api.shared import get_contestant_id_from_cookie
+from jeoparty.app.routes.shared import get_contestant_id_from_cookie
 
 _PING_SAMPLES = 10
 

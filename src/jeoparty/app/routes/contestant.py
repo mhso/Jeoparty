@@ -6,19 +6,18 @@ from typing import Any, Dict, Tuple
 import flask
 from werkzeug.datastructures import FileStorage
 
-from mhooge_flask.routing import make_template_context, make_json_response
+from mhooge_flask.routing import make_json_response
 
 from jeoparty.api.database import Database
 from jeoparty.api.enums import Environment, StageType
 from jeoparty.api.orm.models import Contestant, Game, GameContestant
-from jeoparty.app.routes.api.shared import (
+from jeoparty.app.routes.shared import (
     create_and_validate_model,
-    render_locale_template,
     is_lan_active,
     get_contestant_id_from_cookie,
     save_contestant_id_to_cookie,
 )
-from jeoparty.app.routes.api.socket import get_namespace_handler
+from jeoparty.app.routes.socket import get_namespace_handler
 from jeoparty.api.config import Config, get_avatar_path, get_theme_path, get_bg_image_path, get_buzz_sound_path
 
 contestant_page = flask.Blueprint("contestant_api", __name__, template_folder="templates")

@@ -10,8 +10,8 @@ from jeoparty.api.database import Database
 from jeoparty.api.config import Config
 from jeoparty.api.enums import StageType
 from jeoparty.api.orm.models import Game, GameContestant, GameQuestion
-from jeoparty.app.routes.api.socket import GameSocketHandler, get_namespace_handler
-from jeoparty.app.routes.api.shared import (
+from jeoparty.app.routes.socket import GameSocketHandler, get_namespace_handler
+from jeoparty.app.routes.shared import (
     get_question_answer_sounds,
     get_question_answer_images,
     get_contestant_id_from_cookie,

@@ -17,7 +17,7 @@ from jeoparty.api.database import Database, get_violating_key
 from jeoparty.api.config import Config, get_question_pack_data_path
 from jeoparty.api.orm.models import *
 from jeoparty.api.enums import StageType
-from jeoparty.app.routes.api.shared import (
+from jeoparty.app.routes.shared import (
     validate_file,
     get_validation_error_msg,
     create_and_validate_model,

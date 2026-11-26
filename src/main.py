@@ -18,10 +18,10 @@ from jeoparty.api.database import PostgresDatabase, SQLiteDatabase
 def run_app(args):
     routes = [
         Route("spa", "spa_page"),
-        Route("dashboard", "dashboard_page"),
-        Route("contestant", "contestant_page"),
-        Route("game", "game_page"),
-        Route("auth", "auth_page"),
+        Route("dashboard", "dashboard_page", prefix="api"),
+        Route("contestant", "contestant_page", prefix="api"),
+        Route("game", "game_page", prefix="api"),
+        Route("auth", "auth_page", prefix="api"),
     ]
 
     override_env = None

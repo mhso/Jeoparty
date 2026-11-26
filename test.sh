@@ -41,7 +41,7 @@ podman run \
     -v ../jeoparty_web/dist:/jeoparty/dist \
     -v ./tests/screenshots:/jeoparty/tests/screenshots \
     -v ./tests/videos:/jeoparty/tests/videos \
-    -v /mnt/d/mhooge/jeoparty_web/src/shared/locales:/jeoparty_web/src/shared/locales \
+    -v /mnt/h/mhooge/jeoparty_web/src/shared/locales:/jeoparty_web/src/shared/locales \
     jeoparty_test:latest
 
 podman stop -i postgres_test

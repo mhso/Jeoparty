@@ -336,6 +336,16 @@ class Game(Base):
                 theme_id is not None
             )
 
+        # Correct/wrong overlay icons
+        answer_icons = {
+            key: file_or_fallback(
+                f"{get_theme_path(theme_id, False)}/{key}_icon.png",
+                f"img/{key}_icon.png",
+                theme_id is not None,
+            )
+            for key in ("correct", "wrong")
+        }
+
         return {
             "total_rounds": self.regular_rounds + 1 if self.pack and self.pack.include_finale else self.regular_rounds,
             "player_with_turn": player_with_turn.dump() if player_with_turn else None,
@@ -347,6 +357,7 @@ class Game(Base):
             "ended_at": None if not self.ended_at else self.ended_at.strftime("%Y-%m-%d %H:%M:%S"),
             "power_up_videos": power_videos,
             "theme": theme_dict,
+            **answer_icons,
         }
 
     def get_contestant(self, *, contestant_id: str | None = None, game_contestant_id: str | None = None) -> GameContestant | None:
