@@ -31,7 +31,7 @@ class Config:
 
     # Static regexes for valid titles and names
     VALID_NAME_CHARACTERS = re.compile(r"^[a-zA-Z0-9æøåÆØÅ_\-' ]*$")
-    VALID_TITLE_CHARACTERS = re.compile(r"^[a-zA-Z0-9æøåÆØÅé_\/\-'!?\+\(\),\.:\&\% ]*$")
+    VALID_TITLE_CHARACTERS = re.compile(r"^[a-zA-Z0-9æøåÆØÅéöä_\/\-'!?\+\(\),\.:\&\% ]*$")
 
     # Static default question values
     DEFAULT_ROUND_NAMES = [

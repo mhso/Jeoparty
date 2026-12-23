@@ -444,8 +444,8 @@ def do_database_setup(config: Config, database: SQLiteDatabase):
 @pytest.mark.skipif(os.environ.get("USE_DOCKER") == "1", reason="This test can't run in Docker")
 @pytest.mark.asyncio
 async def test_random_game(locales, config):
-    pack_name = "LoL Jeopardy v8"
-    rounds = 1 if pack_name in ("Julequiz 2025", "LoL Jeopardy v8") else 2
+    pack_name = "Året Der Gik 2026"
+    rounds = 1 if pack_name in ("Året Der Gik 2026", "LoL Jeopardy v8") else 2
     seed = 1234
     random.seed(seed)
 
@@ -488,7 +488,7 @@ async def test_random_game(locales, config):
             async def intro_media_done():
                 return intro_media is None or await intro_media.evaluate("(e) => e.ended")
 
-            await context.wait_for_result(intro_media_done, timeout=30)
+            await context.wait_for_result(intro_media_done, timeout=45)
 
             await asyncio.sleep(1)
 

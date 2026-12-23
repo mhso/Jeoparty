@@ -177,6 +177,8 @@ class Database(SQLAlchemyDatabase):
             if game_id is not None:
                 statement = statement.filter(Game.id == game_id)
 
+            statement = statement.order_by(Game.started_at)
+
             data = session.execute(statement).scalars().all()
             if data == []:
                 return [] if game_id is None else None

@@ -338,7 +338,7 @@ class Game(Base):
 
         # Correct/wrong overlay icons
         answer_icons = {
-            key: file_or_fallback(
+            f"{key}_icon": file_or_fallback(
                 f"{get_theme_path(theme_id, False)}/{key}_icon.png",
                 f"img/{key}_icon.png",
                 theme_id is not None,

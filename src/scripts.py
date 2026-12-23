@@ -220,6 +220,8 @@ class ScriptRunner:
             tunnel.wait()
 
     def transfer_to_postgres(self):
+        print("Don't run this!")
+        return
         from sqlalchemy import create_engine, select, insert
         from sqlalchemy.orm import sessionmaker
 
